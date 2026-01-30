@@ -1,0 +1,85 @@
+body{
+    background-color: rgb(197, 190, 190);
+    text-align: center;
+    margin: auto;
+}
+.sub-container{
+    text-align: center;
+    margin-top: 30px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+#title{
+    font-size: 2.5rem;
+    color: black;
+    padding-top: 40px;
+}
+#mint{
+    font-size: 16px;
+    color: rgb(68, 63, 63);
+
+}
+#mat{
+    margin: 20px;
+    background-color: #ffff;
+text-align: center;
+height: 750px;
+}
+#desc{
+    padding: 20px;
+    font-size: 1.1rem;
+    font-weight: 500;
+    color: rgb(68, 63, 63);
+}
+
+#detail{
+    font-size: 1.5rem;
+    color: black;
+    text-align: center;
+}
+.cont p{
+    align-items: center;
+    justify-content: center;
+    width: 40%;
+    margin: auto;
+    padding-bottom: 30px;
+    font-size: 1.2rem;
+    color: rgb(68, 63, 63);
+}
+.cont{
+    text-align: justify;
+}
+span{
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: black;
+}
+h3{
+    text-align: justify;
+    width: 40%;
+    margin: auto;
+    padding-bottom: 30px;
+    font-size: 1rem;  
+    color: rgb(68, 63, 63);
+    padding-top: 30px;
+    padding-bottom: 30px;
+    line-height: 30px;
+}
+h2{
+    text-align: center;
+    margin: auto;
+    font-size: 1.2rem; 
+    font-weight: bold;  
+}
+/* li::marker{
+    color: black;
+}
+li{
+    font-size: 1rem;
+    color: rgb(68, 63, 63);
+    text-align: center;
+} */
+/* ul li span{
+    color: black;
+    font-size: 1.2rem;
+    font-weight: bold;
+} */

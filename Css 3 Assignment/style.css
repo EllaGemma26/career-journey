@@ -1,0 +1,87 @@
+main{
+    display: flex;
+    justify-content: center;
+    margin: 20% auto 0px;
+}
+body{
+    background-color: whitesmoke;
+}
+#first{
+    background-color: blue;
+    opacity: 0.7;
+    height: 60%;
+    width: 15%;
+    text-align: center;
+    border-radius: 10px;
+    color: white;
+}
+#circle{
+    height: 150px;
+    width: 150px;
+    border-radius: 50%;
+    background-color: hsl(230, 50%, 70%);
+    margin: auto;
+}
+#circle p{
+    padding: 30px;
+}
+span{
+    font-size: 3.5rem;
+    font-weight: bolder;
+}
+#second{
+    background-color: white;
+    height: 60%;
+    width: 15%;
+    text-align: center;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+    color: blue;
+}
+button{
+    width:50%;
+    height: 40px;
+    font-size: 1rem;
+    border-radius: 30px;
+    color: white;
+    background-color: rgb(18, 18, 105);
+    margin-bottom: 30px;
+}
+.sink{
+    padding: 10px 20px;
+}
+#meek1{
+    display: flex;
+    justify-content: space-around;
+    border-radius: 10px;
+    background-color: rgba(228, 197, 202, 0.2);
+    color: rgb(245, 79, 79);
+    margin-bottom: 10px;
+}
+#meek2{
+    display: flex;
+    justify-content: space-around;
+    border-radius: 10px;
+    background-color: rgba(175, 139, 145, 0.2);
+    color: rgb(233, 169, 50);
+    margin-bottom: 10px;
+}
+
+#meek3{
+    display: flex;
+    justify-content: space-around;
+    border-radius: 10px;
+    background-color: rgba(217, 243, 217,0.4);
+    color: rgb(110, 185, 110);
+    margin-bottom: 10px;
+}
+#meek4{
+    display: flex;
+    justify-content: space-around;
+    border-radius: 10px;
+    background-color: rgba(156, 156, 163,0.2);
+    margin-bottom: 20px;
+}
+i{
+    padding-right: 10px;
+}
